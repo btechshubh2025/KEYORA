@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0d12">
+  <meta name="description" content="KEYORA — a beautifully focused typing speed test. Measure your WPM, accuracy and consistency.">
+  <title>KEYORA — Typing, Refined.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar wrap">
+    <a class="brand" href="#" aria-label="Keyora home"><span class="brand-mark">K</span><span>KEYORA<span class="brand-dot">.</span></span></a>
+    <nav class="nav-links"><a href="#test">Typing test</a><a href="#how">How it works</a></nav>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle color theme" title="Toggle theme"><span id="themeIcon">☼</span></button>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="eyebrow"><span class="live-dot"></span> YOUR DAILY PERFORMANCE STUDIO</div>
+      <h1>Find your <span>flow.</span><br>Master every keystroke.</h1>
+      <p class="hero-copy">A calmer space to sharpen your speed, build accuracy, and make every word count.</p>
+      <div class="hero-meta"><span>✦ No sign-up required</span><span>·</span><span>Private by design</span><span>·</span><span>Free forever</span></div>
+    </section>
+
+    <section class="test-shell" id="test">
+      <div class="test-toolbar">
+        <div class="mode-group" aria-label="Test duration">
+          <span class="toolbar-label">TIME</span>
+          <button class="chip active" data-time="15">15s</button>
+          <button class="chip" data-time="30">30s</button>
+          <button class="chip" data-time="60">60s</button>
+          <button class="chip" data-time="120">120s</button>
+        </div>
+        <div class="mode-group difficulty-group" aria-label="Difficulty">
+          <span class="toolbar-label">LEVEL</span>
+          <button class="chip active" data-level="easy">Easy</button>
+          <button class="chip" data-level="medium">Medium</button>
+          <button class="chip" data-level="hard">Hard</button>
+        </div>
+      </div>
+
+      <div class="stats-row">
+        <div class="stat"><span class="stat-label">WPM</span><strong id="wpm">0</strong></div>
+        <div class="stat"><span class="stat-label">ACCURACY</span><strong id="accuracy">100<span class="unit">%</span></strong></div>
+        <div class="stat"><span class="stat-label">TIME LEFT</span><strong id="timeLeft">15<span class="unit">s</span></strong></div>
+        <div class="stat"><span class="stat-label">ERRORS</span><strong id="errors">0</strong></div>
+      </div>
+
+      <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+      <div class="typing-area" id="typingArea" tabindex="0" role="button" aria-label="Typing area. Click here and start typing.">
+        <div class="words" id="words"></div>
+        <div class="start-hint" id="startHint"><span class="keycap">CLICK HERE</span> or start typing to begin</div>
+        <textarea id="typingInput" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Type the displayed text"></textarea>
+      </div>
+      <div class="test-footer">
+        <span id="statusText"><span class="status-dot"></span> Ready when you are</span>
+        <button class="reset-btn" id="restartBtn"><span>↻</span> Restart test <kbd>Tab</kbd></button>
+      </div>
+    </section>
+
+    <section class="result-panel hidden" id="resultPanel">
+      <div class="result-top"><div><div class="eyebrow">SESSION COMPLETE</div><h2>Your rhythm, <span>measured.</span></h2></div><div class="result-badge">✦ KEYORA SCORE</div></div>
+      <div class="result-grid">
+        <div class="result-card primary-result"><span>NET WPM</span><strong id="finalWpm">0</strong><small>words per minute</small></div>
+        <div class="result-card"><span>ACCURACY</span><strong id="finalAccuracy">0%</strong><small>correct keystrokes</small></div>
+        <div class="result-card"><span>CHARACTERS</span><strong id="finalChars">0</strong><small>typed characters</small></div>
+        <div class="result-card"><span>ERRORS</span><strong id="finalErrors">0</strong><small>incorrect keystrokes</small></div>
+      </div>
+      <p class="result-message" id="resultMessage">Every session is progress. Keep the momentum.</p>
+      <button class="primary-btn" id="tryAgainBtn">Try another round <span>→</span></button>
+    </section>
+
+    <section class="below-grid" id="how">
+      <div class="info-card"><div class="info-icon">⌁</div><h3>Speed with substance</h3><p>Track your net words per minute, not just how fast your fingers move.</p></div>
+      <div class="info-card"><div class="info-icon">◎</div><h3>Precision matters</h3><p>Accuracy is measured in real time, so you can build clean and confident habits.</p></div>
+      <div class="info-card"><div class="info-icon">↗</div><h3>Progress, privately</h3><p>Your typing stays in your browser. No account, no uploads, no distractions.</p></div>
+    </section>
+    <footer><a class="brand footer-brand" href="#"><span class="brand-mark">K</span><span>KEYORA<span class="brand-dot">.</span></span></a><span>Type faster. Think sharper.</span><span>© <span id="year"></span> KEYORA STUDIO</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
