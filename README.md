@@ -22,8 +22,7 @@ Open `index.html` in your browser.
 4. Under **Build and deployment**, select **Deploy from a branch**.
 5. Choose branch **main** and folder **/(root)**, then Save.
 6. Wait for GitHub Pages to publish the site. Your URL will be:
-   `https://YOUR-USERNAME.github.io/keyora-typing-test/`
-
+   https://btechshubh2025.github.io/KEYORA/
 ## Keyboard controls
 - Click the typing area or start typing to begin.
 - Press `Tab` to restart the test.
